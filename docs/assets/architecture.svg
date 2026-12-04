@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 300" width="1120" height="300" fill="none" role="img" aria-label="천체 모형 조작 → 자전·공전 궤도 연산 → 3D/2D 동기 시점 렌더링 → 이론·퀴즈 검증">
+  <defs>
+    <marker id="wf-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 1L10 5L0 9Z" fill="#2563EB"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="300" rx="18" fill="#11131B" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.5"/>
+  <text x="36" y="44" fill="#F8FAFC" font-family="Pretendard, 'Malgun Gothic', -apple-system, sans-serif" font-size="18" font-weight="700">천체 모형 조작 → 자전·공전 궤도 연산 → 3D/2D 동기 시점 렌더링 → 이론·퀴즈 검증</text>
+  <g transform="translate(36, 72)">
+    <rect width="234" height="196" rx="12" fill="#1C1F2B" stroke="#2563EB" stroke-opacity="0.52" stroke-width="1.2"/>
+    <rect x="16" y="16" width="68" height="22" rx="6" fill="#2563EB" fill-opacity="0.18"/>
+    <text x="50" y="31" fill="#2563EB" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle">STEP 1</text>
+    <text x="16" y="64" fill="#F8FAFC" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="14.5" font-weight="700">자전 모형 실험</text>
+    <text x="16" y="94" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 서→동 지구 자전 시뮬레이션</text>
+    <text x="16" y="118" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 낮과 밤 경계선 시각화</text>
+    <text x="16" y="142" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 관측자 기준 태양 겉보기 운동</text>
+    <text x="16" y="178" fill="#71717A" font-family="'JetBrains Mono', monospace" font-size="10.5">src/components/</text>
+  </g>
+  <line x1="270" y1="170" x2="300" y2="170" stroke="#2563EB" stroke-width="2" marker-end="url(#wf-arrow)"/>
+  <g transform="translate(304, 72)">
+    <rect width="234" height="196" rx="12" fill="#1C1F2B" stroke="#6366F1" stroke-opacity="0.52" stroke-width="1.2"/>
+    <rect x="16" y="16" width="68" height="22" rx="6" fill="#6366F1" fill-opacity="0.18"/>
+    <text x="50" y="31" fill="#6366F1" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle">STEP 2</text>
+    <text x="16" y="64" fill="#F8FAFC" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="14.5" font-weight="700">공전 · 별자리 실험</text>
+    <text x="16" y="94" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 태양 중심 공전 궤도 이동</text>
+    <text x="16" y="118" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 계절별 대표 별자리 관측</text>
+    <text x="16" y="142" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 공전 방향과 시야각 비교</text>
+    <text x="16" y="178" fill="#71717A" font-family="'JetBrains Mono', monospace" font-size="10.5">src/components/</text>
+  </g>
+  <line x1="538" y1="170" x2="568" y2="170" stroke="#2563EB" stroke-width="2" marker-end="url(#wf-arrow)"/>
+  <g transform="translate(572, 72)">
+    <rect width="234" height="196" rx="12" fill="#1C1F2B" stroke="#38BDF8" stroke-opacity="0.52" stroke-width="1.2"/>
+    <rect x="16" y="16" width="68" height="22" rx="6" fill="#38BDF8" fill-opacity="0.18"/>
+    <text x="50" y="31" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle">STEP 3</text>
+    <text x="16" y="64" fill="#F8FAFC" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="14.5" font-weight="700">3D/2D 시점 전환</text>
+    <text x="16" y="94" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• Three.js 3D 천구 렌더링</text>
+    <text x="16" y="118" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 2D 하늘 관측창 동기화</text>
+    <text x="16" y="142" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 자유 회전·확대·속도 제어</text>
+    <text x="16" y="178" fill="#71717A" font-family="'JetBrains Mono', monospace" font-size="10.5">src/App.jsx</text>
+  </g>
+  <line x1="806" y1="170" x2="836" y2="170" stroke="#2563EB" stroke-width="2" marker-end="url(#wf-arrow)"/>
+  <g transform="translate(840, 72)">
+    <rect width="234" height="196" rx="12" fill="#1C1F2B" stroke="#F59E0B" stroke-opacity="0.52" stroke-width="1.2"/>
+    <rect x="16" y="16" width="68" height="22" rx="6" fill="#F59E0B" fill-opacity="0.18"/>
+    <text x="50" y="31" fill="#F59E0B" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle">STEP 4</text>
+    <text x="16" y="64" fill="#F8FAFC" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="14.5" font-weight="700">이론 정리 · 평가</text>
+    <text x="16" y="94" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 교과서 핵심 도식 요약</text>
+    <text x="16" y="118" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 오개념 진단 퀴즈 모듈</text>
+    <text x="16" y="142" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• GitHub Pages 라이브 서빙</text>
+    <text x="16" y="178" fill="#71717A" font-family="'JetBrains Mono', monospace" font-size="10.5">dist/ · Pages</text>
+  </g>
+</svg>

@@ -1,9 +1,62 @@
-# 🌌 지구의 운동 가상 실험실 (Earth Motion Virtual Lab)
+<div align="center">
 
-초등학교 6학년 과학 **'4. 지구의 운동'** 단원의 교육과정을 완벽히 반영한 웹 기반 3D 및 2D 천체 가상 실험실 플랫폼입니다.  
-학생들과 교사가 교과서 속 자전 및 공전 모형 실험을 웹 브라우저에서 관찰하고, 핵심 이론을 도식화 형태로 학습하며, 교과서 기반의 고도화된 퀴즈를 풀 수 있도록 설계된 단일 페이지 애플리케이션(SPA)입니다.
+![지구의 운동 가상 실험실 Banner](./docs/assets/banner.svg)
+
+# 지구의 운동 가상 실험실
+
+**초등 6학년 과학 「지구의 운동」 지구 자전·공전 · 달의 위상 변화 3D/2D 천체 가상 실험실**  
+*3D & 2D Celestial Virtual Lab for Earth Rotation, Revolution & Moon Phases*
+
+![React](https://img.shields.io/badge/React-Vite_SPA-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Three.js](https://img.shields.io/badge/Three.js-3D_2D_Orbit-2563EB?style=flat-square&logo=threedotjs&logoColor=white) ![Grade](https://img.shields.io/badge/Grade-초등_6학년_과학-4F46E5?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-2563EB?style=flat-square)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-2563EB?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/earth-spin-orbit/)
+
+[🌐 라이브 데모](https://ll7098ll.github.io/earth-spin-orbit/) · [✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
+
+</div>
 
 ---
+
+## ✨ 핵심 기능
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f1.svg" width="32" align="left" hspace="10" alt="우주 시점(3D) × 지구 관측 시점(2D) 연동" />
+      <strong>우주 시점(3D) × 지구 관측 시점(2D) 연동</strong><br/><br/>
+      우주 밖에서 본 지구 자전·공전 모형과 지구 위 관측자가 하늘을 올려다본 천체 움직임을 실시간 동기화합니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f2.svg" width="32" align="left" hspace="10" alt="낮과 밤 · 태양의 일주 운동 시뮬레이션" />
+      <strong>낮과 밤 · 태양의 일주 운동 시뮬레이션</strong><br/><br/>
+      서에서 동으로 자전하는 지구 위 관측자의 위치에 따라 태양이 동쪽에서 떠서 서쪽으로 지는 원리를 직관화합니다.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f3.svg" width="32" align="left" hspace="10" alt="지구 공전과 계절별 대표 별자리 탐구" />
+      <strong>지구 공전과 계절별 대표 별자리 탐구</strong><br/><br/>
+      공전 궤도 위치(봄·여름·가을·겨울)에 따라 한밤중 남쪽 하늘에서 보이는 별자리가 달라지는 이유를 실험합니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f4.svg" width="32" align="left" hspace="10" alt="핵심 도식 이론 카드 & 교과서 기반 퀴즈" />
+      <strong>핵심 도식 이론 카드 & 교과서 기반 퀴즈</strong><br/><br/>
+      실험 관찰 직후 핵심 개념 도식을 복습하고 심화 퀴즈로 오개념을 즉시 점검할 수 있습니다.
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🏗️ 아키텍처 및 워크플로
+
+<div align="center">
+
+![지구의 운동 가상 실험실 Architecture & Workflow](./docs/assets/architecture.svg)
+
+</div>
+
+---
+
+## 📖 상세 안내 및 가이드
 
 ## 📅 교육과정 및 교과서 연계 분석 (Curriculum Alignment)
 
