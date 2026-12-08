@@ -9,7 +9,7 @@
 
 ![React](https://img.shields.io/badge/React-Vite_SPA-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Three.js](https://img.shields.io/badge/Three.js-3D_2D_Orbit-2563EB?style=flat-square&logo=threedotjs&logoColor=white) ![Grade](https://img.shields.io/badge/Grade-초등_6학년_과학-4F46E5?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-2563EB?style=flat-square)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-2563EB?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/earth-spin-orbit/)
 
-[🌐 라이브 데모](https://ll7098ll.github.io/earth-spin-orbit/) · [✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
+[🌐 라이브 데모](https://ll7098ll.github.io/earth-spin-orbit/) · [✨ 핵심 기능](#-핵심-기능) · [🔄 아키텍처](#-아키텍처-및-워크플로) · [🚀 빠른 시작](#-시작하기-및-실행-방법-getting-started) · [📁 프로젝트 구조](#-프로젝트-파일-구조-directory-structure)
 
 </div>
 
@@ -46,7 +46,7 @@
 
 ---
 
-## 🏗️ 아키텍처 및 워크플로
+## 🔄 아키텍처 및 워크플로
 
 <div align="center">
 
@@ -55,8 +55,6 @@
 </div>
 
 ---
-
-## 📖 상세 안내 및 가이드
 
 ## 📅 교육과정 및 교과서 연계 분석 (Curriculum Alignment)
 
@@ -71,7 +69,7 @@
 
 ---
 
-## 🛠️ 기술 아키텍처 및 구현 상세 (Technical Architecture)
+## 🧩 기술 구현 상세 (Technical Implementation)
 
 본 프로그램은 외부 플러그인 설치 없이 크롬북을 비롯한 저사양 교육용 기기에서 구동되도록 경량화된 웹 표준 기술로 개발되었습니다.
 
