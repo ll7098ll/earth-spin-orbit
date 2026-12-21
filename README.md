@@ -7,7 +7,7 @@
 **초등 6학년 과학 「지구의 운동」 지구 자전·공전 · 달의 위상 변화 3D/2D 천체 가상 실험실**  
 *3D & 2D Celestial Virtual Lab for Earth Rotation, Revolution & Moon Phases*
 
-![React](https://img.shields.io/badge/React-Vite_SPA-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Three.js](https://img.shields.io/badge/Three.js-3D_2D_Orbit-2563EB?style=flat-square&logo=threedotjs&logoColor=white) ![Grade](https://img.shields.io/badge/Grade-초등_6학년_과학-4F46E5?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-2563EB?style=flat-square)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-2563EB?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/earth-spin-orbit/)
+![React](https://img.shields.io/badge/React-Vite_SPA-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Three.js](https://img.shields.io/badge/Three.js-3D_2D_Orbit-2563EB?style=flat-square&logo=threedotjs&logoColor=white) ![Grade](https://img.shields.io/badge/Grade-초등_6학년_과학-4F46E5?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-2563EB?style=flat-square)](./LICENSE) [![Deploy](https://github.com/ll7098ll/earth-spin-orbit/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/ll7098ll/earth-spin-orbit/actions/workflows/deploy-pages.yml) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-2563EB?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/earth-spin-orbit/)
 
 [🌐 라이브 데모](https://ll7098ll.github.io/earth-spin-orbit/) · [✨ 핵심 기능](#-핵심-기능) · [🔄 아키텍처](#-아키텍처-및-워크플로) · [🚀 빠른 시작](#-시작하기-및-실행-방법-getting-started) · [📁 프로젝트 구조](#-프로젝트-파일-구조-directory-structure)
 
@@ -37,7 +37,7 @@
       공전 궤도 위치(봄·여름·가을·겨울)에 따라 한밤중 남쪽 하늘에서 보이는 별자리가 달라지는 이유를 실험합니다.
     </td>
     <td width="50%" valign="top">
-      <img src="./docs/assets/icons/f4.svg" width="32" align="left" hspace="10" alt="핵심 도식 이론 카드 & 교과서 기반 퀴즈" />
+      <img src="./docs/assets/icons/f4.svg" width="32" align="left" hspace="10" alt="핵심 도식 이론 카드 &amp; 교과서 기반 퀴즈" />
       <strong>핵심 도식 이론 카드 & 교과서 기반 퀴즈</strong><br/><br/>
       실험 관찰 직후 핵심 개념 도식을 복습하고 심화 퀴즈로 오개념을 즉시 점검할 수 있습니다.
     </td>
